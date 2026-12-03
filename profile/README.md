@@ -22,3 +22,10 @@ Laboratoire indépendant de logiciels, d’agents IA et de recherche appliquée.
 - [Tableau GitHub Projects](https://github.com/orgs/JNM-Technology/projects/1) · [Feuille de route publique](https://github.com/joselobinho100/Joselobinho100/blob/main/ROADMAP.md)
 - [Proposer une amélioration](https://github.com/joselobinho100/Joselobinho100/issues/new/choose) · [Contribuer](https://github.com/joselobinho100/Joselobinho100/blob/main/CONTRIBUTING.md) · [Sécurité](https://github.com/joselobinho100/Joselobinho100/blob/main/SECURITY.md) · [Licence](https://github.com/joselobinho100/Joselobinho100/blob/main/LICENSE)
 - [12 divisions](https://joselobinho100.github.io/Joselobinho100/#divisions) · [Identité visuelle](https://joselobinho100.github.io/Joselobinho100/#identite) · [Dépôt des sources et téléchargements](https://github.com/joselobinho100/Joselobinho100)
+
+
+## Démarrer avec JNM
+
+[![Explorer les projets JNM](https://raw.githubusercontent.com/joselobinho100/Joselobinho100/main/assets/jnm/card-explorer.svg)](https://joselobinho100.github.io/Joselobinho100/explorer/)
+
+[Guide de démarrage et architecture](https://github.com/joselobinho100/Joselobinho100/blob/main/docs/START-HERE.md) · [Dépôts des douze divisions](https://github.com/orgs/JNM-Technology/repositories) · [Galerie et attestations](https://joselobinho100.github.io/Joselobinho100/trophees/)
